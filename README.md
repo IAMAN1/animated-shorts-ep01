@@ -1,39 +1,28 @@
 # Animated Shorts — Episode 01
 
-A 60-second vertical animated short using **2D characters in a 3D environment**.
+**The Mayor's Hat Took the Scenic Route** — an original 60-second vertical comedy short.
 
-## Episode concept
+## Delivered master
+- H.264 MP4, 1440 × 2560, 30 fps
+- Exactly 60 seconds / 1,800 video frames
+- AAC stereo audio, 48 kHz
+- Original English narration, synthesized music and sound effects
 
-**Working title:** The Mayor's Hat Took the Scenic Route  
-**Genre:** Light comedy / visual chase  
-**Runtime:** 60 seconds  
-**Format:** 9:16 vertical  
-**Delivery target:** 1440 × 2560, 30 fps (1,800 frames)
+## Project contents in the delivery package
+- Editable Remotion + React Three Fiber scene source under `src/`
+- Original uploaded Skill source retained under `source-template/`
+- Original audio helper templates under `audio-template/`
+- Python offline renderer and audio generation scripts under `scripts/`
+- Story, shot list, setup notes and QA report under `production/`
+- Final MP4, preview and contact sheet under `out/`
 
-## Project contents
+## Rendering status — important
+The delivered MP4 is a complete playable **offline 2.5D illustrated proof-of-delivery**. It uses a painted layered town/bridge/river environment, original 2D character cards, animated props and camera crops. It is **not** a native Three.js render.
 
-The starter production package contains:
-- Story script and shot list
-- Production plan and style bible
-- Audio cue sheet
-- Three.js / Remotion bridge source templates
-- Audio generation and mixing helper scripts
+An editable Remotion + React Three Fiber project implementation is included in the delivery package, but npm dependency installation timed out in the build environment, so the Remotion project has not been build-verified. To produce the full native 3D version, install dependencies on a network-enabled Windows machine and follow `WINDOWS_SETUP.md`.
 
-## Important production status
-
-This repository currently contains the project overview only. The starter package archive and its source-template files have **not yet been committed to this repository**. The starter archive was prepared separately in the ChatGPT conversation.
-
-The bridge files are templates, not a complete Remotion application. They require integration into a runnable project, asset creation, timeline adaptation, rendering, and QA before an MP4 can be considered finished.
-
-## Planned production pipeline
-
-1. Integrate the bridge source into a Remotion project.
-2. Implement the 10-shot, 60-second episode timeline.
-3. Create and rig the 2D characters.
-4. Build the 3D environment, camera moves, and lighting.
-5. Add dialogue, sound effects, and music.
-6. Render a 9:16 preview, review timing and continuity, then render final output.
+## Local setup
+See `WINDOWS_SETUP.md` and `README.md` inside the project delivery archive.
 
 ## License
-
-No license has been assigned yet. All third-party templates and dependencies retain their original licenses; verify them before redistribution.
+No license has been assigned to this episode package. Third-party libraries retain their respective licenses.
